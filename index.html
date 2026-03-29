@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- AOS CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+  />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo">Gian<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text" data-aos="fade-right" data-aos-duration="1200">
+        <p class="tag">Welcome to my portfolio</p>
+        <h1>Hi, I'm <span>Gian</span></h1>
+        <h2>I am a <span id="typing"></span></h2>
+        <p class="hero-desc">
+          I build modern, responsive, and user-friendly websites using HTML,
+          CSS, and JavaScript. I enjoy creating clean layouts and smooth user
+          experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+
+        <div class="socials">
+          <a href="https://web.facebook.com/gian.kenneth.esperonce.2024" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://github.com/SerGian69" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/gian-kenneth-esperonce-2024" target="_blank">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image" data-aos="zoom-in" data-aos-duration="1400">
+        <div class="image-card">
+          <img src="profile.png" alt="Profile" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-image" data-aos="fade-right" data-aos-duration="1000">
+        <img src="profile.png" alt="About Me" />
+      </div>
+
+      <div class="about-text" data-aos="fade-left" data-aos-duration="1000">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          I'm a passionate web developer who loves building responsive and
+          modern websites. I focus on making layouts that look clean on desktop,
+          tablet, and mobile devices.
+        </p>
+        <p>
+          I enjoy learning new technologies and improving my design and coding
+          skills through real projects.
+        </p>
+
+        <div class="info-boxes">
+          <div class="info-box" data-aos="flip-up" data-aos-delay="100">
+            <h3>Experience</h3>
+            <p>Frontend Projects</p>
+          </div>
+          <div class="info-box" data-aos="flip-up" data-aos-delay="200">
+            <h3>Education</h3>
+            <p>Student / Developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills section" id="skills">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">My Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+          <i class="fab fa-html5"></i>
+          <h3>HTML</h3>
+          <p>Semantic and clean structure</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS</h3>
+          <p>Responsive design and animations</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fab fa-js"></i>
+          <h3>JavaScript</h3>
+          <p>Interactive and dynamic UI</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>Responsive Design</h3>
+          <p>Mobile-friendly layouts</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+          <i class="fab fa-github"></i>
+          <h3>GitHub</h3>
+          <p>Project version control</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="500">
+          <i class="fas fa-paint-brush"></i>
+          <h3>UI Design</h3>
+          <p>Modern and simple interfaces</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">Projects</h2>
+
+      <div class="projects-grid">
+        <div class="project-card" data-aos="zoom-in-up" data-aos-delay="0">
+          <img src="portfolio.png" alt="Project 1" />
+          <div class="project-content">
+            <h3>Portfolio Website</h3>
+            <p>A modern personal portfolio with responsive design.</p>
+            <div class="project-links">
+              <a href="#" class="btn small">Live Demo</a>
+              <a href="#" class="btn btn-outline small">Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="zoom-in-up" data-aos-delay="100">
+          <img src="ui.png" alt="Project 2" />
+          <div class="project-content">
+            <h3>Ordering System UI</h3>
+            <p>A responsive ordering interface with a user-friendly layout.</p>
+            <div class="project-links">
+              <a href="#" class="btn small">Live Demo</a>
+              <a href="#" class="btn btn-outline small">Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="zoom-in-up" data-aos-delay="200">
+          <img src="portfolio.png" alt="Project 3" />
+          <div class="project-content">
+            <h3>Creative UI Design</h3>
+            <p>A clean and modern UI design focused on usability.</p>
+            <div class="project-links">
+              <a href="#" class="btn small">Live Demo</a>
+              <a href="#" class="btn btn-outline small">Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">Contact Me</h2>
+
+      <div class="contact-wrapper" data-aos="fade-up" data-aos-duration="1000">
+        <form id="contactForm" class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Gian. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function () {
+      emailjs.init("cdj9ydARsK-d4Pjr3");
+    })();
+  </script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
